@@ -20,6 +20,14 @@
       if(!window.postReady) document.documentElement.classList.remove('js');
     },2200);
   </script>
+<style>
+.stage-note .start-date{display:grid;gap:5px}
+.stage-note .start-date::before{display:none}
+.start-date time{white-space:nowrap}
+.start-date [data-countdown]{font-variant-numeric:tabular-nums;color:#ffdc95}
+.letter-start{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;color:#693f2c;font:1rem/1.45 var(--read);margin-bottom:10px}
+.letter-start [data-countdown]{color:#225746}
+</style>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -49,7 +57,7 @@
       <header class="stage-note requires-js">
         <p><svg aria-hidden="true"><use href="#env"/></svg> ТЕБЕ ПИСЬМО</p>
         <h1>Зимняя<br><span>почта</span></h1>
-        <span class="stage-location">У северной заставы</span>
+        <div class="stage-location start-date"><span>Старт <time datetime="2026-12-18T12:00:00+03:00">18.12.2026 в 12:00 МСК</time></span><span data-countdown role="timer" aria-live="off"></span></div>
       </header>
       <div class="snowfall requires-js" aria-hidden="true"></div>
       <div class="scene3d requires-js" aria-hidden="true">
@@ -113,6 +121,7 @@
 <path fill="#e6cc92" d="M39 13h6v1h-3v2h-2v4h1v2h4v2h-6v-2h-2v-6h2z"/><path fill="#819b91" d="m8 40 13-15 9 10 9-13 13 16v17H8z"/><path fill="#d4d2ae" d="m14 33 7-8 6 7-5-3-2 3-1-1zm19-4 6-7 8 10-6-4-2 2-2-2z"/><path fill="#234b43" d="M8 46h4v-4h3v-9h2v8h2v4h3v5h23v-5h3v-8h2v7h3v10H8z"/><path fill="#dbba82" d="M22 48V38h14v10z"/><path fill="#934e3c" d="m18 38 10-9 12 8-3 2-9-6-8 7z"/><path fill="#f5dfab" d="m18 37 10-10 13 10-3 1-10-7-8 7z"/><path fill="#865439" d="M24 41h3v3h-3zm5-1h4v8h-4z"/><path fill="#e4d2a8" d="M8 48h13v-2h4v2h12v-2h5v2h9v5H8z"/><path fill="#e6d0a2" d="M12 56h3v1h-2v4h2v1h-3zm3 1h1v4h-1zm5-1h1v6h-1zm-1 1h1v1h-1zm16 2h13v1H35z"/></g></svg><svg class="postmark-lines" viewBox="0 0 112 56" aria-hidden="true" shape-rendering="crispEdges"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2 12c12-7 23 7 36 0s24 7 37 0M2 20c12-7 23 7 36 0s24 7 37 0M2 28c12-7 23 7 36 0s24 7 37 0M2 36c12-7 23 7 36 0s24 7 37 0M83 11h20l7 7v19l-7 7H83l-7-7V18z"/><path fill="none" stroke="currentColor" stroke-width="1.5" d="M93 16v22m-9-17 18 12m0-12L84 33"/></svg><p class="meta">СЕВЕРНАЯ ЗАСТАВА <span aria-hidden="true">/</span> <b>ЛИЧНО В РУКИ</b></p>
           <h2 class="pixel-title" id="heading" tabindex="-1" aria-label="Зимняя сборка"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="35" height="7" viewBox="0 0 35 7" fill="currentColor" shape-rendering="crispEdges"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM12 0h1v1h-1zM16 0h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM18 1h1v1h-1zM19 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM27 2h1v1h-1zM28 2h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM34 0h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM33 1h1v1h-1zM34 1h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM31 3h1v1h-1zM32 3h1v1h-1zM33 3h1v1h-1zM34 3h1v1h-1zM32 4h1v1h-1zM33 4h1v1h-1zM34 4h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM33 5h1v1h-1zM34 5h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM33 6h1v1h-1zM34 6h1v1h-1z"/></svg><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="35" height="7" viewBox="0 0 35 7" fill="currentColor" shape-rendering="crispEdges"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM18 1h1v1h-1zM19 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM27 1h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM27 5h1v1h-1zM28 5h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM33 1h1v1h-1zM34 1h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM32 3h1v1h-1zM33 3h1v1h-1zM34 3h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM34 4h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM34 5h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM33 6h1v1h-1zM34 6h1v1h-1z"/></svg></h2>
           <p class="letter-copy"><strong>Залетай к нам в Minecraft!</strong> У печки есть свободное место. Днём пойдём на рыбалку, вечером достроим дом. А кровать в Незер на этот раз не берём.</p>
+          <div class="start-date letter-start"><span>Начинаем <time datetime="2026-12-18T12:00:00+03:00">18.12.2026 в 12:00 МСК</time></span><span data-countdown role="timer" aria-live="off"></span></div>
           <div class="letter-resources">
             <h2>Как присоединиться</h2>
             <div class="links" id="inviteLinks">
@@ -366,5 +375,19 @@ setTimeout(()=>{
 </script>
   <script src="./valley.js"></script>
   <script src="./mailbox.js"></script>
+<script>
+(() => {
+  const start = Date.parse('2026-12-18T12:00:00+03:00');
+  const clocks = document.querySelectorAll('[data-countdown]');
+  function update() {
+    const seconds = Math.max(0, Math.ceil((start - Date.now()) / 1000));
+    const digits = [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60]
+      .map(value => String(value).padStart(2, '0')).join(':');
+    clocks.forEach(clock => { clock.textContent = seconds ? 'До старта ' + digits : 'Мы начали!'; });
+    if (seconds) setTimeout(update, 1000 - Date.now() % 1000);
+  }
+  update();
+})();
+</script>
 </body>
 </html>
