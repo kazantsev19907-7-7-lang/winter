@@ -21,7 +21,10 @@
     },2200);
   </script>
 <style>
-.stage-note .start-date{display:grid;gap:5px}
+.stage-note .start-date{display:grid;gap:6px;font-size:clamp(20px,2.2vw,36px);line-height:1.13;text-shadow:0 2px 3px #102837}
+.stage-note .start-date [data-countdown]{font-size:1.35em}
+@media(max-width:580px){.stage-note .start-date{font-size:clamp(17px,5vw,24px);gap:3px}}
+@media(max-height:520px){.stage-note .start-date{font-size:17px;gap:2px}}
 .stage-note .start-date::before{display:none}
 .start-date time{white-space:nowrap}
 .start-date [data-countdown]{font-variant-numeric:tabular-nums;color:#ffdc95}
